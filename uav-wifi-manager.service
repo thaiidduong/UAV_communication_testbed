@@ -1,0 +1,15 @@
+[Unit]
+Description=UAV Wi-Fi Manager
+Wants=NetworkManager.service
+After=NetworkManager.service
+
+[Service]
+Type=simple
+User=son
+WorkingDirectory=/home/son/UAV_WIFI_Manager
+ExecStart=/usr/bin/python3 /home/son/UAV_WIFI_Manager/wifi_manager.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

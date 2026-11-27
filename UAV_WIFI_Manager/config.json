@@ -1,0 +1,34 @@
+{
+  "mode": "monitoring_only",
+  "interface": "wlan0",
+  "scan_interval_seconds": 15,
+  "scan_wait_seconds": 2,
+
+  "switching": {
+    "enabled": false,
+    "minimum_signal_gain_percent": 12,
+    "minimum_candidate_signal_percent": 55,
+    "minimum_current_signal_percent": 0,
+    "stable_scans_required": 3,
+    "minimum_dwell_seconds": 120,
+    "cooldown_seconds": 180,
+    "switch_timeout_seconds": 35,
+    "verify_internet_after_switch": true,
+    "verification_targets": ["1.1.1.1", "8.8.8.8"],
+    "verification_ping_count": 2,
+    "rollback_on_failure": true
+  },
+
+  "monitoring": {
+    "ping_target": "1.1.1.1",
+    "ping_count": 3,
+    "show_unknown_access_points": true
+  },
+
+  "logging": {
+    "directory": "logs",
+    "level": "INFO",
+    "rotate_bytes": 2000000,
+    "backup_count": 5
+  }
+}
